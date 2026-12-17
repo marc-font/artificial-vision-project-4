@@ -1,0 +1,4 @@
+images/dataset_bovw/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
